@@ -52,12 +52,13 @@
       <p class="hero-subtitle" style="color: var(--text-dim); font-size: 1.2rem; max-width: 600px; margin-bottom: 3rem;" data-aos="fade-up" data-aos-delay="400">
         I build Android and cross-platform apps with Kotlin, Flutter and React Native, from payment terminals to on-device AI.
       </p>
+      <p class="hero-proof">Three apps with 100K+ downloads each on Google Play</p>
       <div class="hero-cta">
         <a href="#work" class="btn-primary" style="background: var(--accent-primary); color: white; padding: 16px 32px; border-radius: 12px; text-decoration: none; font-weight: 600; box-shadow: 0 10px 20px var(--accent-glow);">View Technical Portfolio</a>
       </div>
     </section>
 
-    <!-- Work Section (Bento Grid) -->
+    <!-- Work Section -->
     <section id="work" style="padding: 100px 0;">
       <div class="container">
         <div style="text-align: center; margin-bottom: 4rem;">
@@ -65,169 +66,106 @@
           <p style="color: var(--text-dim);">A curated selection of production-grade architectures.</p>
         </div>
 
-        <div class="bento-grid">
-          
-          <!-- 1. Notely Voice AI (Featured) -->
-          <div class="bento-item large glass-card" data-aos="fade-up">
-             <img src="assets/img/portfolio/notely.webp" width="1200" height="1200" loading="lazy" class="bento-img" alt="Notely">
-             <div class="bento-overlay">
-                <span style="color: var(--accent-primary); font-size: 0.8rem; font-weight: 700; text-transform: uppercase;">Featured Project | 100k+ Downloads</span>
-                <h3 style="font-size: 2rem; margin: 10px 0;">Notely Voice AI</h3>
-                <p style="color: var(--text-dim);">Privacy-first transcription engine built with shared business logic across mobile platforms.</p>
-                <div><a class="case-link" href="notely.html" aria-label="Read the Notely Voice case study">Read case study</a></div>
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 15px;">
-                  <div style="display: flex; gap: 10px;">
-                    <span class="tech-tag" style="border-color: var(--accent-primary); color: var(--accent-primary);">KMP</span>
-                    <span class="tech-tag">On-Device ML</span>
-                  </div>
-                  <div style="display: flex; gap: 10px;">
-                    <a href="https://play.google.com/store/apps/details?id=com.module.notelycompose.android" target="_blank" class="project-link" style="background: #a4c639; width: 36px; height: 36px; font-size: 1rem;"><i class="bi bi-android"></i></a>
-                    <a href="https://apps.apple.com/us/app/notely-voice-ai-voice-to-text/id6745835691" target="_blank" class="project-link" style="background: #ffffff; color: #000; width: 36px; height: 36px; font-size: 1rem;"><i class="bi bi-apple"></i></a>
-                  </div>
-                </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <img class="project-media" src="assets/img/portfolio/notely.webp" width="1200" height="1200" loading="lazy" alt="Notely Voice notes list on a phone">
+            <div class="project-body">
+              <h3>Notely Voice</h3>
+              <p class="project-proof">100K+ downloads on Google Play</p>
+              <p>Voice notes that turn into searchable text, with transcription that can run entirely on the phone.</p>
+              <p class="project-tech">Kotlin Multiplatform, Compose Multiplatform, Swift</p>
+              <div class="project-actions">
+                <a class="project-main-link" href="notely.html" aria-label="Read the Notely Voice case study">Read case study</a>
+                <a href="https://play.google.com/store/apps/details?id=com.module.notelycompose.android" target="_blank" rel="noopener" aria-label="Notely Voice on Google Play">Google Play</a>
+                <a href="https://apps.apple.com/us/app/notely-voice-ai-voice-to-text/id6745835691" target="_blank" rel="noopener" aria-label="Notely Voice on the App Store">App Store</a>
+              </div>
             </div>
-          </div>
+          </article>
 
-          <!-- 2. OneSitting JAMB -->
-          <div class="bento-item large glass-card" data-aos="fade-up" data-aos-delay="100">
-            <img src="assets/img/portfolio/onesitting.webp" width="1200" height="1200" loading="lazy" class="bento-img" alt="OneSitting">
-            <div class="bento-overlay">
-                <span style="color: var(--accent-secondary); font-size: 0.8rem; font-weight: 700; text-transform: uppercase;">Top EdTech | 100k+ Downloads</span>
-                <h3 style="font-size: 2rem; margin: 10px 0;">OneSitting JAMB</h3>
-                <p style="color: var(--text-dim);">AI-Powered EdTech platform for personalized learning and examination excellence.</p>
-                <div><a class="case-link" href="onesitting.html" aria-label="Read the OneSitting case study">Read case study</a></div>
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 15px;">
-                  <div style="display: flex; gap: 10px;">
-                    <span class="tech-tag">Kotlin</span>
-                    <span class="tech-tag">AI Vision</span>
-                  </div>
-                  <a href="https://play.google.com/store/apps/details?id=com.onesitting.jambcbtapp" target="_blank" class="project-link" style="background: #a4c639;"><i class="bi bi-android"></i></a>
-                </div>
+          <article class="project-card">
+            <img class="project-media" src="assets/img/portfolio/onesitting.webp" width="1200" height="1200" loading="lazy" alt="OneSitting exam practice app on a phone">
+            <div class="project-body">
+              <h3>OneSitting JAMB</h3>
+              <p class="project-proof">100K+ downloads on Google Play</p>
+              <p>Timed exam practice for Nigerian university applicants, built to keep working offline.</p>
+              <p class="project-tech">Kotlin, Jetpack Compose, Room</p>
+              <div class="project-actions">
+                <a class="project-main-link" href="onesitting.html" aria-label="Read the OneSitting JAMB case study">Read case study</a>
+                <a href="https://play.google.com/store/apps/details?id=com.onesitting.jambcbtapp" target="_blank" rel="noopener" aria-label="OneSitting JAMB on Google Play">Google Play</a>
+              </div>
             </div>
-          </div>
+          </article>
 
-          <!-- Stats Card -->
-          <div class="bento-item glass-card" data-aos="fade-up" data-aos-delay="200" style="background: var(--accent-primary); border: none; display: flex; align-items: center; justify-content: center;">
-            <div style="text-align: center;">
-              <h4 style="font-size: 3.5rem; font-weight: 800; line-height: 1;">10+</h4>
-              <p style="font-weight: 600; text-transform: uppercase; font-size: 0.7rem; letter-spacing: 1px;">Prod Apps</p>
+          <article class="project-card">
+            <img class="project-media" src="assets/img/portfolio/blupay.webp" width="1200" height="1200" loading="lazy" alt="BluPay running on a handheld payment terminal">
+            <div class="project-body">
+              <h3>BluPay</h3>
+              <p class="project-proof">100K+ downloads on Google Play</p>
+              <p>Mobile money and QR payments for merchants in Ghana, on phones and payment terminals.</p>
+              <p class="project-tech">Flutter, Kotlin, POS terminal SDKs</p>
+              <div class="project-actions">
+                <a class="project-main-link" href="blupay.html" aria-label="Read the BluPay case study">Read case study</a>
+                <a href="https://play.google.com/store/apps/details?id=com.blupenguin.blupay" target="_blank" rel="noopener" aria-label="BluPay on Google Play">Google Play</a>
+                <a href="https://apps.apple.com/us/app/blupayment/id1573938529" target="_blank" rel="noopener" aria-label="BluPay on the App Store">App Store</a>
+              </div>
             </div>
-          </div>
+          </article>
 
-          <!-- Bloomingbet POS -->
-          <div class="bento-item glass-card utility-card" data-aos="fade-up" data-aos-delay="200">
-            <div class="bento-overlay small">
+          <article class="project-card">
+            <img class="project-media" src="assets/img/portfolio/ourlgamoney.webp" width="1200" height="840" loading="lazy" alt="OurLgaMoni dashboard on a laptop">
+            <div class="project-body">
+              <h3>OurLgaMoni</h3>
+              <p class="project-proof">Live at ourlgamoni.com</p>
+              <p>Turns public government reports into a clear view of the money allocated to Nigeria's 774 local governments.</p>
+              <p class="project-tech">Next.js, Supabase, Python</p>
+              <div class="project-actions">
+                <a class="project-main-link" href="https://ourlgamoni.com" target="_blank" rel="noopener" aria-label="Visit the OurLgaMoni website">Visit website</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="project-list">
+          <h3>More projects</h3>
+          <ul>
+            <li>
               <div>
-                <h4 style="margin: 0;">Bloomingbet POS</h4>
-                <p style="color: var(--text-dim); margin: 0; font-size: 0.8rem;">Kotlin | POS for betting agents</p>
-                <a class="case-link" href="bloomingbet.html" aria-label="Read the Bloomingbet POS case study">Read case study</a>
+                <h4>Niish Pay</h4>
+                <p>Merchant payments and digital wallet. Kotlin.</p>
               </div>
-            </div>
-          </div>
-
-          <!-- 4. OurLgaMoney -->
-          <div class="bento-item wide glass-card" data-aos="fade-up" data-aos-delay="300">
-            <img src="assets/img/portfolio/ourlgamoney.webp" width="1200" height="840" loading="lazy" class="bento-img" alt="OurLgaMoney">
-            <div class="bento-overlay small">
-              <div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-                <div>
-                  <h4 style="margin: 0;">OurLgaMoni</h4>
-                  <p style="color: var(--text-dim); margin: 0; font-size: 0.8rem;">Governance Transparency | ourlgamoni.com</p>
-                </div>
-                <a href="https://ourlgamoni.com" target="_blank" class="project-link small"><i class="bx bx-link-external"></i></a>
+              <div class="project-actions">
+                <a href="https://play.google.com/store/apps/details?id=com.niishcloud.merchant.app" target="_blank" rel="noopener" aria-label="Niish Pay on Google Play">Google Play</a>
               </div>
-            </div>
-          </div>
+            </li>
 
-          <!-- Blupay POS -->
-          <div class="bento-item wide glass-card" data-aos="fade-up" data-aos-delay="400">
-            <img src="assets/img/portfolio/blupay.webp" width="1200" height="1200" loading="lazy" class="bento-img" alt="Blupay">
-            <div class="bento-overlay small">
-              <div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-                <div>
-                  <span style="color: var(--accent-secondary); font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">100k+ Downloads</span>
-                  <h4 style="margin: 5px 0;">Blupay POS</h4>
-                  <p style="color: var(--text-dim); margin: 0; font-size: 0.8rem;">Flutter | POS SDK Integration</p>
-                  <a class="case-link" href="blupay.html" aria-label="Read the BluPay case study">Read case study</a>
-                </div>
-                <div style="display: flex; gap: 10px;">
-                  <a href="https://play.google.com/store/apps/details?id=com.blupenguin.blupay" target="_blank" class="project-link small" style="background: #a4c639;"><i class="bi bi-android"></i></a>
-                  <a href="https://apps.apple.com/us/app/blupayment/id1573938529" target="_blank" class="project-link small" style="background: #ffffff; color: #000;"><i class="bi bi-apple"></i></a>
-                </div>
+            <li>
+              <div>
+                <h4>Klica OCR</h4>
+                <p>Turns photos of text into editable documents. Kotlin.</p>
               </div>
-            </div>
-          </div>
-
-          <!-- Niish Pay -->
-          <div class="bento-item glass-card utility-card" data-aos="fade-up" data-aos-delay="500">
-            <img src="assets/img/portfolio/niishpay.webp" width="1080" height="600" loading="lazy" class="bento-img" alt="Niish Pay">
-            <div class="bento-overlay small">
-              <div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-                <div>
-                  <h4 style="margin: 0;">Niish Pay</h4>
-                  <p style="color: var(--text-dim); margin: 0; font-size: 0.8rem;">Kotlin | Digital Wallet</p>
-                </div>
-                <a href="https://play.google.com/store/apps/details?id=com.niishcloud.merchant.app" target="_blank" class="project-link small" style="background: #a4c639;"><i class="bi bi-android"></i></a>
+              <div class="project-actions">
+                <a href="https://play.google.com/store/apps/details?id=com.klica.aitexteditor" target="_blank" rel="noopener" aria-label="Klica OCR on Google Play">Google Play</a>
               </div>
-            </div>
-          </div>
+            </li>
 
-          <!-- Klica OCR -->
-          <div class="bento-item glass-card utility-card" data-aos="fade-up" data-aos-delay="600">
-            <img src="assets/img/portfolio/klica_ocr.webp" width="1024" height="1024" loading="lazy" class="bento-img" alt="Klica OCR">
-            <div class="bento-overlay small">
-              <div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-                <div>
-                  <h4 style="margin: 0;">Klica OCR</h4>
-                  <p style="color: var(--text-dim); margin: 0; font-size: 0.8rem;">Kotlin | AI Vision</p>
-                </div>
-                <a href="https://play.google.com/store/apps/details?id=com.klica.aitexteditor" target="_blank" class="project-link small" style="background: #a4c639;"><i class="bi bi-android"></i></a>
+            <li>
+              <div>
+                <h4>Ascom Pay</h4>
+                <p>Payments, savings and bills. React Native.</p>
               </div>
-            </div>
-          </div>
-
-          <!-- Ascom Pay -->
-          <div class="bento-item glass-card utility-card" data-aos="fade-up" data-aos-delay="700">
-            <img src="assets/img/portfolio/ascompay.webp" width="1080" height="600" loading="lazy" class="bento-img" alt="Ascom Pay">
-            <div class="bento-overlay small">
-              <div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-                <div>
-                  <h4 style="margin: 0;">Ascom Pay</h4>
-                  <p style="color: var(--text-dim); margin: 0; font-size: 0.8rem;">React Native | Gateway</p>
-                </div>
-                <div style="display: flex; gap: 10px;">
-                  <a href="https://play.google.com/store/apps/details?id=com.ascompay_mobile" target="_blank" class="project-link small" style="background: #a4c639;"><i class="bi bi-android"></i></a>
-                  <a href="https://apps.apple.com/us/app/ascom-pay/id6541750547" target="_blank" class="project-link small" style="background: #ffffff; color: #000;"><i class="bi bi-apple"></i></a>
-                </div>
+              <div class="project-actions">
+                <a href="https://play.google.com/store/apps/details?id=com.ascompay_mobile" target="_blank" rel="noopener" aria-label="Ascom Pay on Google Play">Google Play</a>
+                <a href="https://apps.apple.com/us/app/ascom-pay/id6541750547" target="_blank" rel="noopener" aria-label="Ascom Pay on the App Store">App Store</a>
               </div>
-            </div>
-          </div>
+            </li>
 
-          <!-- Nuring -->
-          <div class="bento-item glass-card utility-card" data-aos="fade-up" data-aos-delay="800">
-            <img src="assets/img/portfolio/nuring.webp" width="1200" height="1200" loading="lazy" class="bento-img" alt="Nuring">
-            <div class="bento-overlay small">
-              <div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-                <div>
-                  <h4 style="margin: 0;">Nuring</h4>
-                  <p style="color: var(--text-dim); margin: 0; font-size: 0.8rem;">React Native | Islamic Prayer & Wellness</p>
-                </div>
+            <li>
+              <div>
+                <h4>Nuring</h4>
+                <p>Islamic prayer and wellness. React Native.</p>
               </div>
-            </div>
-          </div>
-
-          <!-- Stack Mastery -->
-          <div class="bento-item wide glass-card utility-card" data-aos="fade-up" data-aos-delay="900">
-             <div style="padding: 2rem; display: flex; flex-direction: column; justify-content: center; height: 100%;">
-               <h4 style="margin-bottom: 15px; font-size: 1.2rem;">Multi-Framework Stack</h4>
-               <div style="display: flex; gap: 10px; flex-wrap: wrap;">
-                 <span class="tech-tag" style="border-color: var(--accent-primary); color: var(--accent-primary);">Kotlin</span>
-                 <span class="tech-tag" style="border-color: #02569B; color: #02569B;">Flutter</span>
-                 <span class="tech-tag" style="border-color: #61dafb; color: #61dafb;">React Native</span>
-               </div>
-             </div>
-          </div>
-
+            </li>
+          </ul>
         </div>
       </div>
     </section>
