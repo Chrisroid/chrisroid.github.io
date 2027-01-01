@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notely Voice case study | Christian Asarhasa</title>
+  <meta name="description" content="A voice notes app that records, transcribes and organises ideas on Android and iOS. I work on it as part of a small team, mostly in shared Kotlin code.">
+  <link href="assets/img/favicon-32x32.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link href="assets/css/nextgen.css" rel="stylesheet">
+  <link href="assets/css/case-study.css" rel="stylesheet">
+</head>
+
+<body>
+  <main class="cs-page">
+    <a class="cs-back" href="index.html#work">&larr; All projects</a>
+    <article>
+      <h1>Notely Voice: shared Kotlin on Android and iOS</h1>
+      <p class="cs-lead">A voice notes app that records, transcribes and organises ideas on Android and iOS. I work on it as part of a small team, mostly in shared Kotlin code.</p>
+
+      <img class="cs-banner" src="assets/img/portfolio/notely.webp" width="1200" height="1200" alt="Notely Voice notes list on a phone">
+
+      <dl class="cs-facts">
+        <div><dt>My role</dt><dd>Mobile engineer on a small team</dd></div>
+        <div><dt>When</dt><dd>October 2025 to present</dd></div>
+        <div><dt>Reach</dt><dd>100K+ downloads, rated 4.2 on Google Play</dd></div>
+        <div><dt>Built with</dt><dd>Kotlin Multiplatform, Compose Multiplatform, Swift, Supabase</dd></div>
+      </dl>
+
+      <section>
+        <h2>The problem</h2>
+        <p>People have ideas while walking, driving or sitting in a lecture, when typing is not practical. Notely lets them speak instead, then turns the recording into text they can search and edit.</p>
+        <p>Voice notes are also personal. The app offers transcription that runs entirely on the device, alongside a faster cloud option, and most of it has to behave the same way on two platforms.</p>
+      </section>
+      <section>
+        <h2>What I worked on</h2>
+        <h3>Onboarding and the app interface</h3>
+        <p>I built onboarding screens, the navigation drawer, the notes and dictionary screens, and the colour theme in Compose Multiplatform, so both platforms share one interface.</p>
+        <h3>Sign-in and account recovery</h3>
+        <p>I implemented Google and Apple sign-in, in-app browser sign-in, password recovery and a complete data wipe on logout.</p>
+        <h3>Reminders and notifications</h3>
+        <p>I added daily reminders with several time slots, and push notifications that open the right screen. Messages can be targeted by country and language, and I built the web dashboard the team sends them from.</p>
+        <h3>Home screen widgets</h3>
+        <p>I built widgets for quick recording and recent notes, so a thought can be captured without opening the app first.</p>
+        <h3>AI assistant connections</h3>
+        <p>I built the server and sign-in flow that let people connect their notes to assistants such as ChatGPT and Claude.</p>
+        <h3>iOS keyboard</h3>
+        <p>I rebuilt the key grid of the Notely dictation keyboard in UIKit, with multi-touch and key popups, to reduce typing lag.</p>
+      </section>
+      <section>
+        <h2>A decision worth explaining</h2>
+        <p>Exact alarms would have made reminders fire to the minute, but Google Play restricts that permission to apps that truly depend on it. I moved reminders to an inexact alarm that still fires while the phone is idle. A reminder can arrive slightly late, and in return the app meets Play policy without asking for a sensitive permission.</p>
+      </section>
+      <section>
+        <h2>Where it stands</h2>
+        <p>Notely Voice has passed 100,000 downloads on Google Play and is also on the App Store. I am still working on it.</p>
+      </section>
+
+      <nav class="cs-links" aria-label="Project links">
+        <a class="primary" href="https://play.google.com/store/apps/details?id=com.module.notelycompose.android" target="_blank" rel="noopener">Get it on Google Play</a>
+        <a href="https://apps.apple.com/us/app/notely-voice-ai-voice-to-text/id6745835691" target="_blank" rel="noopener">View on the App Store</a>
+        <a href="onesitting.html">Next: OneSitting JAMB</a>
+        <a href="index.html#contact">Contact me</a>
+      </nav>
+    </article>
+  </main>
+</body>
+
+</html>

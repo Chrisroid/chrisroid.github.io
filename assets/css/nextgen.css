@@ -461,3 +461,23 @@ body {
     margin-bottom: 1.75rem !important;
   }
 }
+
+/* Case study links on project cards */
+.case-link {
+  display: inline-block;
+  padding: 6px 0;
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-underline-offset: 4px;
+  pointer-events: auto;
+}
+
+.case-link:hover {
+  color: #6ee7b7;
+}
+
+.case-link:focus-visible {
+  outline: 2px solid var(--accent-secondary);
+  outline-offset: 3px;
+}

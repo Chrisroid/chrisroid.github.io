@@ -1,0 +1,116 @@
+/* Case study pages. Loaded after nextgen.css, which supplies the colors and font. */
+.cs-page {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 5rem;
+}
+
+.cs-page a:focus-visible {
+  outline: 2px solid var(--accent-secondary);
+  outline-offset: 3px;
+}
+
+.cs-back {
+  display: inline-block;
+  padding: 0.5rem 0;
+  color: var(--text-dim);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.cs-back:hover {
+  color: var(--text-main);
+}
+
+.cs-page h1 {
+  font-size: clamp(2.25rem, 7vw, 3.75rem);
+  font-weight: 800;
+  line-height: 1.1;
+  margin: 2rem 0 1rem;
+}
+
+.cs-lead {
+  color: var(--text-dim);
+  font-size: 1.3rem;
+  line-height: 1.6;
+  max-width: 62ch;
+}
+
+.cs-banner {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 24px;
+  margin: 2.5rem 0 0;
+}
+
+.cs-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 1.5rem;
+  margin: 2.5rem 0 0;
+  padding: 1.5rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.cs-facts dt {
+  color: var(--text-dim);
+  font-size: 0.95rem;
+  margin-bottom: 0.25rem;
+}
+
+.cs-facts dd {
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.cs-page h2 {
+  font-size: 1.75rem;
+  font-weight: 800;
+  margin: 3.5rem 0 1rem;
+}
+
+.cs-page h3 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin: 1.75rem 0 0.4rem;
+}
+
+.cs-page section p {
+  color: #cbd5e1;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  max-width: 66ch;
+}
+
+.cs-page section p + p {
+  margin-top: 1rem;
+}
+
+.cs-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 3.5rem;
+}
+
+.cs-links a {
+  padding: 14px 24px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: var(--text-main);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.cs-links a:hover {
+  border-color: var(--text-main);
+}
+
+.cs-links a.primary {
+  background: #4f46e5;
+  border-color: #4f46e5;
+}
