@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OneSitting JAMB case study | Christian Asarhasa</title>
+  <meta name="description" content="An Android app that helps Nigerian students prepare for JAMB, the university entrance exam taken on a computer. I architected it and launched it on Google Play.">
+  <link href="assets/img/favicon-32x32.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link href="assets/css/nextgen.css" rel="stylesheet">
+  <link href="assets/css/case-study.css" rel="stylesheet">
+</head>
+
+<body>
+  <main class="cs-page">
+    <a class="cs-back" href="index.html#work">&larr; All projects</a>
+    <article>
+      <h1>OneSitting: exam practice that works offline</h1>
+      <p class="cs-lead">An Android app that helps Nigerian students prepare for JAMB, the university entrance exam taken on a computer. I architected it and launched it on Google Play.</p>
+
+      <img class="cs-banner" src="assets/img/portfolio/onesitting.webp" width="1200" height="1200" alt="OneSitting exam practice app on a phone">
+
+      <dl class="cs-facts">
+        <div><dt>My role</dt><dd>Android engineer, Klica Technologies</dd></div>
+        <div><dt>When</dt><dd>May 2023 to August 2025</dd></div>
+        <div><dt>Reach</dt><dd>100K+ downloads, rated 4.5 on Google Play</dd></div>
+        <div><dt>Built with</dt><dd>Kotlin, Jetpack Compose, MVVM, Room, Retrofit</dd></div>
+      </dl>
+
+      <section>
+        <h2>The problem</h2>
+        <p>JAMB is a timed, computer-based exam. Many candidates practise from printed past questions, which teach the content but not the clock or the screen.</p>
+        <p>The students who need the app most often have low-end phones and limited data. It had to run well on modest hardware and keep working without a connection.</p>
+      </section>
+      <section>
+        <h2>What I built</h2>
+        <h3>Practice that feels like the exam</h3>
+        <p>Students sit timed past questions by subject and year, with an on-screen calculator, in an interface modelled on the real test.</p>
+        <h3>Questions stored on the phone</h3>
+        <p>Past questions are kept in a local Room database, so practice continues when the network does not.</p>
+        <h3>A move to Jetpack Compose</h3>
+        <p>I led the migration from the older interface to Jetpack Compose. User engagement rose by 20% after the change.</p>
+        <h3>In-app purchases</h3>
+        <p>I added purchases to the app, so paid access is handled inside it.</p>
+      </section>
+      <section>
+        <h2>A decision worth explaining</h2>
+        <p>I kept the structure simple: MVVM, with the local database as the place screens read from and the network used to fill it. That is more work at the start than loading each question online, but it suits students who cannot count on a connection.</p>
+      </section>
+      <section>
+        <h2>Where it stands</h2>
+        <p>OneSitting has passed 100,000 downloads. It has kept growing since my contract ended and now also covers WAEC and Post-UTME preparation.</p>
+      </section>
+
+      <nav class="cs-links" aria-label="Project links">
+        <a class="primary" href="https://play.google.com/store/apps/details?id=com.onesitting.jambcbtapp" target="_blank" rel="noopener">Get it on Google Play</a>
+        <a href="blupay.html">Next: BluPay</a>
+        <a href="index.html#contact">Contact me</a>
+      </nav>
+    </article>
+  </main>
+</body>
+
+</html>
