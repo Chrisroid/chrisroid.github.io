@@ -1,13 +1,14 @@
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap');
 
 :root {
-  --bg-void: #020617;
-  --bg-card: rgba(15, 23, 42, 0.6);
-  --accent-primary: #6366f1;
-  --accent-secondary: #10b981;
-  --accent-glow: rgba(99, 102, 241, 0.3);
-  --text-main: #f8fafc;
-  --text-dim: #94a3b8;
+  --bg-void: #0b1411;
+  --bg-card: #14211c;
+  --accent-primary: #3ddc84;
+  --accent-hover: #6ee7a8;
+  --on-accent: #06210f;
+  --text-main: #f1f7f4;
+  --text-body: #cddad3;
+  --text-dim: #a3b5ac;
   --glass-border: rgba(255, 255, 255, 0.05);
   --glass-shine: rgba(255, 255, 255, 0.1);
 }
@@ -24,10 +25,6 @@ body {
   color: var(--text-main);
   font-family: 'Outfit', sans-serif;
   overflow-x: hidden;
-  background-image: 
-    radial-gradient(circle at 0% 0%, var(--accent-glow) 0%, transparent 40%),
-    radial-gradient(circle at 100% 100%, rgba(16, 185, 129, 0.1) 0%, transparent 40%);
-  background-attachment: fixed;
 }
 
 /* High-End Glassmorphism */
@@ -41,33 +38,6 @@ body {
   transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
   position: relative;
   overflow: hidden;
-}
-
-.glass-card:hover {
-  transform: translateY(-10px) scale(1.02);
-  border-color: var(--glass-shine);
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 
-              0 0 20px var(--accent-glow);
-}
-
-.glass-card::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: -100%;
-  width: 100%;
-  height: 100%;
-  background: linear-gradient(
-    90deg,
-    transparent,
-    rgba(255, 255, 255, 0.05),
-    transparent
-  );
-  transition: 0.5s;
-}
-
-.glass-card:hover::before {
-  left: 100%;
 }
 
 /* Next-Gen Hero */
@@ -98,27 +68,8 @@ body {
   z-index: 2;
 }
 
-.hero-glow {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  width: 120%;
-  height: 120%;
-  background: var(--accent-glow);
-  filter: blur(30px);
-  border-radius: 50%;
-  z-index: 1;
-  animation: pulse 4s infinite ease-in-out;
-}
-
-@keyframes pulse {
-  0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 0.5; }
-  50% { transform: translate(-50%, -50%) scale(1.1); opacity: 0.8; }
-}
-
 .hero-badge {
-  background: var(--accent-glow);
+  background: transparent;
   color: var(--accent-primary);
   padding: 8px 16px;
   border-radius: 100px;
@@ -132,9 +83,7 @@ body {
   font-size: clamp(3rem, 10vw, 6rem);
   font-weight: 800;
   line-height: 1.1;
-  background: linear-gradient(to right, #fff, var(--text-dim));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: var(--text-main);
   margin-bottom: 1.5rem;
 }
 
@@ -144,8 +93,8 @@ body {
   justify-content: center;
   width: 44px;
   height: 44px;
-  background: var(--accent-secondary);
-  color: white;
+  background: var(--accent-primary);
+  color: var(--on-accent);
   border-radius: 12px;
   text-decoration: none;
   font-size: 1.2rem;
@@ -154,8 +103,7 @@ body {
 }
 
 .project-link:hover {
-  transform: scale(1.1) rotate(5deg);
-  box-shadow: 0 0 15px var(--accent-secondary);
+  background: var(--accent-hover);
 }
 
 /* Custom Nav */
@@ -164,7 +112,7 @@ body {
   bottom: 2rem;
   left: 50%;
   transform: translateX(-50%);
-  background: rgba(15, 23, 42, 0.8);
+  background: rgba(20, 33, 28, 0.94);
   backdrop-filter: blur(10px);
   padding: 12px 24px;
   border-radius: 100px;
@@ -225,67 +173,6 @@ body {
   }
 }
 
-/* Interactive Background Elements */
-.bg-interactive {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  z-index: -10;
-  overflow: hidden;
-  pointer-events: none;
-  background: var(--bg-void);
-}
-
-.aura {
-  position: absolute;
-  border-radius: 50%;
-  filter: blur(100px);
-  opacity: 0.3;
-  will-change: transform;
-  transform: translate3d(var(--mouse-x, 0), calc(var(--mouse-y, 0) + var(--scroll-y, 0)), 0);
-  transition: transform 0.4s cubic-bezier(0.23, 1, 0.32, 1);
-}
-
-.aura-1 {
-  width: 60vw;
-  height: 60vw;
-  background: var(--accent-primary);
-  top: -20%;
-  left: -10%;
-}
-
-.aura-2 {
-  width: 40vw;
-  height: 40vw;
-  background: var(--accent-secondary);
-  bottom: -10%;
-  right: -5%;
-}
-
-.aura-3 {
-  width: 80vw;
-  height: 80vw;
-  background: #1e1b4b;
-  top: 30%;
-  left: 20%;
-  opacity: 0.15;
-}
-
-.mouse-glow {
-  position: fixed;
-  top: -150px;
-  left: -150px;
-  width: 300px;
-  height: 300px;
-  background: radial-gradient(circle, rgba(99, 102, 241, 0.15) 0%, transparent 70%);
-  pointer-events: none;
-  z-index: -5;
-  will-change: transform;
-  transition: transform 0.1s ease-out;
-}
-
 /* Hero: keep the main button on screen and clear of the floating nav */
 .hero-container {
   height: auto;
@@ -296,6 +183,16 @@ body {
 
 .hero-cta .btn-primary {
   display: inline-block;
+  padding: 16px 32px;
+  background: var(--accent-primary);
+  border-radius: 12px;
+  color: var(--on-accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.hero-cta .btn-primary:hover {
+  background: var(--accent-hover);
 }
 
 @media (max-height: 850px) {
@@ -328,7 +225,7 @@ body {
 }
 
 .hero-proof {
-  color: #6ee7b7;
+  color: var(--accent-primary);
   font-size: 1.1rem;
   font-weight: 600;
   margin-bottom: 2rem;
@@ -352,7 +249,7 @@ body {
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  background: #0f172a;
+  background: var(--bg-card);
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 20px;
 }
@@ -371,7 +268,7 @@ body {
   flex-direction: column;
   gap: 0.6rem;
   padding: 1.75rem;
-  color: #cbd5e1;
+  color: var(--text-body);
   font-size: 1.05rem;
   line-height: 1.55;
 }
@@ -384,7 +281,7 @@ body {
 }
 
 .project-proof {
-  color: #6ee7b7;
+  color: var(--accent-primary);
   font-weight: 600;
 }
 
@@ -414,24 +311,24 @@ body {
 }
 
 .project-actions a:hover {
-  color: #6ee7b7;
+  color: var(--accent-primary);
 }
 
 .project-actions .project-main-link {
   padding: 0.6rem 1.1rem;
-  background: #4f46e5;
+  background: var(--accent-primary);
   border-radius: 10px;
-  color: #ffffff;
+  color: var(--on-accent);
   text-decoration: none;
 }
 
 .project-actions .project-main-link:hover {
-  background: #4338ca;
-  color: #ffffff;
+  background: var(--accent-hover);
+  color: var(--on-accent);
 }
 
 .project-actions a:focus-visible {
-  outline: 2px solid var(--accent-secondary);
+  outline: 2px solid var(--accent-primary);
   outline-offset: 3px;
 }
 
