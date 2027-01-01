@@ -6,7 +6,7 @@
 }
 
 .cs-page a:focus-visible {
-  outline: 2px solid var(--accent-secondary);
+  outline: 2px solid var(--accent-primary);
   outline-offset: 3px;
 }
 
@@ -80,7 +80,7 @@
 }
 
 .cs-page section p {
-  color: #cbd5e1;
+  color: var(--text-body);
   font-size: 1.1rem;
   line-height: 1.7;
   max-width: 66ch;
@@ -111,6 +111,12 @@
 }
 
 .cs-links a.primary {
-  background: #4f46e5;
-  border-color: #4f46e5;
+  background: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: var(--on-accent);
+}
+
+.cs-links a.primary:hover {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
 }
